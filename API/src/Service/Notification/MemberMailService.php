@@ -24,8 +24,8 @@ final class MemberMailService
             member: $member,
             subject: '📚 Recibimos tu solicitud de socio',
             headerColor: '#2c3e50',
-            titulo: '¡Recibimos tu solicitud!',
-            mensaje: 'Tu solicitud para hacerte socio de la biblioteca quedó registrada y está pendiente de revisión. Te vamos a avisar por este medio cuando sea aprobada o rechazada.'
+            titulo: '¡Tu solicitud fue registrada!',
+            mensaje: 'Acercate a la biblioteca con tu DNI para finalizar el trámite y activar tu membresía. Te esperamos en el horario de atención al público.'
         );
     }
 
